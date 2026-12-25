@@ -1,0 +1,27 @@
+{
+  "name": "promo-video",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "audio:fallback": "node scripts/generate-fallback-audio.mjs",
+    "master-audio": "node scripts/master-audio.mjs",
+    "render:vertical": "remotion render PortfolioVertical out/promo-vertical.mp4",
+    "render:landscape": "remotion render PortfolioLandscape out/promo-landscape.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.551",
+    "@remotion/google-fonts": "^4.0.551",
+    "@remotion/transitions": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}

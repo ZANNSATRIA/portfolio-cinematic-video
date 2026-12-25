@@ -1,0 +1,7 @@
+node_modules/
+.remotion/
+.remotion-bundle/
+dist/
+build/
+out/
+public/audio/.tmp-*

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="PLC">
+  <defs>
+    <linearGradient id="plcBg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0058B8"/>
+      <stop offset="100%" stop-color="#002859"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="24" fill="url(#plcBg)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2.8"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 42H40M40 28V56M56 28V56M56 42H74M102 42H108" stroke="#FFFFFF" stroke-width="6.2"/>
+    <path d="M81 28C73 34 73 50 81 56M95 28C103 34 103 50 95 56" stroke="#7CC4FF" stroke-width="6.2"/>
+  </g>
+  <rect x="24" y="74" width="80" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.16" stroke="#7CC4FF" stroke-opacity="0.6" stroke-width="1.8"/>
+  <text x="64" y="95.5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19.5" font-weight="800" letter-spacing="2.2">PLC</text>
+</svg>
