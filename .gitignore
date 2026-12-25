@@ -1,0 +1,6 @@
+node_modules/
+.remotion/
+.remotion-bundle/
+out/
+dist/
+build/

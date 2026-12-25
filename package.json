@@ -1,0 +1,27 @@
+{
+  "name": "portfolio-cinematic-video",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "audio:build": "node scripts/generate-cinematic-audio.mjs",
+    "render": "remotion render src/index.ts PortfolioShowcase out/portfolio_showcase.mp4 --gl=swangle --concurrency=2"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.551",
+    "@remotion/google-fonts": "^4.0.551",
+    "gsap": "^3.12.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.174.0",
+    "typescript": "^7.1.2"
+  }
+}
